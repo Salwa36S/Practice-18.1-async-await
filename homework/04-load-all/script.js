@@ -27,9 +27,9 @@ async function loadAll() {
   return result
 }
 async function main() {
-  const results = await loadAll()
-  let start = Date.now()
-  console.log(results.join(','))
-  console.log("Done in " +rounded(start)+ " ms")
+  const start = Date.now();
+  const results = await loadAll();
+  console.log(results.join(", "));
+  console.log("Done in " + rounded(start) + " ms");
 }
 main()
