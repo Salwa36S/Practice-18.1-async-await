@@ -22,3 +22,11 @@ function rounded(start) {
 }
 
 // your code
+async function main() {
+  const start = Date.now();
+  const requests = ids.map((id) => loadPrice(id))
+  const prices = await Promise.all(requests)
+  const sum = prices.reduce((total, price) => total + price, 0)
+  console.log("Sum: " + sum + " in " + rounded(start) + " ms")
+}
+main();

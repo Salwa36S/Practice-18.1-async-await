@@ -22,7 +22,7 @@ function loadData(shouldFail) {
   });
 }
 
-const shouldFail = true;
+const shouldFail = false;
 
 // your code
 async function main() {

@@ -24,3 +24,15 @@ function loadPrice(id) {
 }
 
 // your code
+async function getPriceOrZero(id){
+  try{
+    const price = await loadPrice(id)
+    return price
+  }catch{ return 0}
+}
+async function main() {
+   getPriceOrZero(1).then(console.log)
+   getPriceOrZero(99).then(console.log)
+  
+}
+main()
